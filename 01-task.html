@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 01</title>
+</head>
+
+<body>
+
+    <!-- 1 -->
+    <!-- <button id="testBtn" onclick="alert('Hello World')">Test Button</button> -->
+
+    <!-- 2 -->
+    <!-- <button onclick="showMessage()">
+        testBtn2
+    </button> -->
+
+    <!-- 3 -->
+    <button id="my-div">
+        testbut3
+    </button>
+    <script>
+        // 2
+        //  function showMessage() {
+        //     alert('Hello World');
+        // }
+
+        //3
+        let div = document.querySelector("#my-div");
+        
+        div.onclick = showMessage3;
+
+        function showMessage3() {
+            alert('Hello World');
+        }
+        
+    </script>
+</body>
+
+</html>
